@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misión 1: Restablecer Energía | PROTOCOLO ORIÓN-9</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body data-pagina="mision1">
+    <main class="panel-principal">
+        <header class="cabecera-mision">
+            <div class="info-progreso">FASE 1 DE 3 // NÚCLEO ENERGÉTICO</div>
+            <div class="caja-temporizador">
+                TIEMPO RESTANTE: <span id="temporizador" class="tiempo-valor">20</span>s
+            </div>
+        </header>
+
+        <section class="contenido-mision">
+            <h2>Misión 1: Restablecer Energía</h2>
+            <p class="descripcion-emergencia">
+                El sistema de energía principal presenta una sobrecarga. Resuelve la ecuación de calibración para estabilizar los circuitos.
+            </p>
+
+            <div class="pantalla-datos">
+                <span class="etiqueta-dato">OPERACIÓN DE CALIBRACIÓN:</span>
+                <div id="operacion-matematica" class="valor-destacado">-- + --</div>
+            </div>
+
+            <form id="form-mision1" class="formulario-mision">
+                <label for="respuesta-mision1">Ingresa el valor resultante:</label>
+                <input type="number" id="respuesta-mision1" placeholder="Ej. 42" autocomplete="off" required>
+                <button type="submit" id="btn-validar-mision1" class="btn-primario">
+                    CALIBRAR ENERGÍA
+                </button>
+            </form>
+
+            <p id="mensaje-feedback" class="mensaje-estado" aria-live="polite"></p>
+        </section>
+
+        <footer class="acciones-panel">
+            <button type="button" id="btn-siguiente-mision" class="btn-exito oculto">
+                AVANZAR A MISIÓN 2 ➔
+            </button>
+        </footer>
+    </main>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

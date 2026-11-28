@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe Final | PROTOCOLO ORIÓN-9</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body data-pagina="resultado">
+    <main class="panel-principal" id="panel-resultado">
+        <header class="cabecera-alerta">
+            <span id="badge-resultado" class="badge-alerta">REPORTE DE MISIÓN</span>
+            <h1 id="titulo-resultado">PROCESANDO INFORME...</h1>
+        </header>
+
+        <section class="contenido-mision">
+            <p id="mensaje-resultado" class="descripcion-emergencia">
+                Cargando telemetría final de la nave...
+            </p>
+            <p id="detalle-resultado" class="texto-sistema"></p>
+
+            <div class="panel-audio">
+                <button type="button" id="btn-repetir-resultado" class="btn-secundario">
+                    🔊 Repetir informe de voz
+                </button>
+            </div>
+        </section>
+
+        <footer class="acciones-panel">
+            <button type="button" id="btn-reiniciar-juego" class="btn-primario">
+                VOLVER A JUGAR
+            </button>
+        </footer>
+    </main>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

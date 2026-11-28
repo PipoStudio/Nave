@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misión 2: Desbloquear Navegación | PROTOCOLO ORIÓN-9</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body data-pagina="mision2">
+    <main class="panel-principal">
+        <header class="cabecera-mision">
+            <div class="info-progreso">FASE 2 DE 3 // CONTROL DE RUMBO</div>
+            <div class="caja-temporizador">
+                TIEMPO RESTANTE: <span id="temporizador" class="tiempo-valor">20</span>s
+            </div>
+        </header>
+
+        <section class="contenido-mision">
+            <h2>Misión 2: Desbloquear Navegación</h2>
+            <p class="descripcion-emergencia">
+                El piloto automático está bloqueado por seguridad. Descifra el código numérico secreto entre <strong>1 y 20</strong> para retomar el timón.
+            </p>
+
+            <div class="pantalla-datos">
+                <span class="etiqueta-dato">INTENTOS DISPONIBLES:</span>
+                <div id="intentos-restantes" class="valor-destacado">5</div>
+            </div>
+
+            <form id="form-mision2" class="formulario-mision">
+                <label for="codigo-mision2">Introduce código (1 - 20):</label>
+                <input type="number" id="codigo-mision2" min="1" max="20" placeholder="1 - 20" autocomplete="off" required>
+                <button type="submit" id="btn-validar-mision2" class="btn-primario">
+                    VERIFICAR CÓDIGO
+                </button>
+            </form>
+
+            <p id="mensaje-feedback" class="mensaje-estado" aria-live="polite"></p>
+        </section>
+
+        <footer class="acciones-panel">
+            <button type="button" id="btn-siguiente-mision" class="btn-exito oculto">
+                AVANZAR A MISIÓN 3 ➔
+            </button>
+        </footer>
+    </main>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

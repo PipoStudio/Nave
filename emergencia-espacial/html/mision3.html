@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misión 3: Estabilizar Reactor | PROTOCOLO ORIÓN-9</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body data-pagina="mision3">
+    <main class="panel-principal">
+        <header class="cabecera-mision">
+            <div class="info-progreso">FASE 3 DE 3 // NÚCLEO TERMONUCLEAR</div>
+            <div class="caja-temporizador">
+                TIEMPO RESTANTE: <span id="temporizador" class="tiempo-valor">20</span>s
+            </div>
+        </header>
+
+        <section class="contenido-mision">
+            <h2>Misión 3: Estabilizar el Reactor</h2>
+            <p class="descripcion-emergencia">
+                El reactor principal presenta fluctuaciones críticas. Evalúa la lectura térmica y ejecuta la maniobra correcta de inmediato:
+            </p>
+
+            <ul class="guia-protocolo">
+                <li><strong>Mayor a 100 °C:</strong> ENFRIAR</li>
+                <li><strong>Entre 70 °C y 100 °C:</strong> MANTENER</li>
+                <li><strong>Menor a 70 °C:</strong> CALENTAR</li>
+            </ul>
+
+            <div class="pantalla-datos">
+                <span class="etiqueta-dato">TEMPERATURA ACTUAL DEL REACTOR:</span>
+                <div id="temperatura-reactor" class="valor-destacado">-- °C</div>
+            </div>
+
+            <div class="grupo-botones-reactor">
+                <button type="button" class="btn-accion-reactor" data-accion="ENFRIAR">
+                    ❄️ ENFRIAR
+                </button>
+                <button type="button" class="btn-accion-reactor" data-accion="MANTENER">
+                    ⚖️ MANTENER
+                </button>
+                <button type="button" class="btn-accion-reactor" data-accion="CALENTAR">
+                    🔥 CALENTAR
+                </button>
+            </div>
+
+            <p id="mensaje-feedback" class="mensaje-estado" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

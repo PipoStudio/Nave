@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROTOCOLO ORIÓN-9 | Emergencia Espacial</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Pixelify+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="inicio" class="pantalla-inicio">
+    <!-- Fondo espacial animado -->
+    <div class="escena-espacio" aria-hidden="true">
+        <div class="estrellas estrellas-fondo"></div>
+        <div class="estrellas estrellas-frente"></div>
+    </div>
+
+    <!-- Contenedor poblado dinámicamente con naves en distintos planos de profundidad -->
+    <div class="enjambre-naves" id="enjambre-naves" aria-hidden="true"></div>
+
+    <!-- Oscuridad progresiva en la parte inferior -->
+    <div class="oscuridad-inferior" aria-hidden="true"></div>
+
+    <!-- Escotilla con movimiento suave + traje flotante encima + luces neón cyberpunk arriba -->
+    <div class="marco-escotilla" aria-hidden="true">
+        <img
+            src="https://res.cloudinary.com/djeljniac/image/upload/v1795824712/escotilla_hxkdlp.png"
+            alt=""
+            class="imagen-escotilla"
+        >
+        <img
+            src="https://res.cloudinary.com/djeljniac/image/upload/v1795827531/Astronauta_1_u8ic5z.png"
+            alt=""
+            class="traje-flotante-inferior"
+        >
+        <div class="iluminacion-escotilla iluminacion-cyberpunk" id="iluminacion-escotilla"></div>
+    </div>
+
+    <!-- Consola compacta -->
+    <main class="ventana-consola consola-compacta" id="consola-inicio">
+        <div class="barra-ventana">
+            <span class="titulo-barra">ORION-9_OS // EMERGENCIA.EXE</span>
+            <div class="controles-ventana">
+                <span class="ctrl-btn">-</span>
+                <span class="ctrl-btn">□</span>
+                <span class="ctrl-btn">×</span>
+            </div>
+        </div>
+
+        <div class="cuerpo-consola cuerpo-compacto">
+            <header class="cabecera-juego">
+                <span class="badge-alerta parpadeo-pixel">¡ALERTA CRÍTICA!</span>
+                <h1 class="titulo-pixel titulo-compacto">PROTOCOLO ORIÓN-9</h1>
+            </header>
+
+            <section class="caja-mensaje-consola">
+                <div class="etiqueta-terminal">&gt; TRANSMISIÓN DE EMERGENCIA_</div>
+                <p class="texto-lectura">
+                    <strong>¡ALERTA!</strong> La nave está en estado crítico y a punto de colisionar. Supera <strong>3 pruebas consecutivas</strong> contra reloj para recuperar el control.
+                </p>
+                <p class="texto-lectura">
+                    Un asistente virtual te guiará por voz en cada fase. ¿Podrás salvar la nave?
+                </p>
+
+                <div class="fila-celebracion oculto" id="contenedor-celebracion">
+                    <img
+                        src="https://res.cloudinary.com/djeljniac/image/upload/v1795821679/misioncompletada_zzyjrc.gif"
+                        alt="Misión completada"
+                        class="sprite-celebracion"
+                    >
+                </div>
+            </section>
+
+            <section class="panel-voz-pixel">
+                <div class="fila-voz">
+                    <span id="estado-voz" class="estado-voz-texto">Asistente listo...</span>
+                    <button type="button" id="btn-repetir-voz" class="btn-pixel btn-pixel-secundario">
+                        🔊 Repetir voz
+                    </button>
+                </div>
+            </section>
+
+            <footer class="pie-inicio">
+                <button type="button" id="btn-iniciar-mision" class="btn-pixel btn-pixel-primario">
+                    ▶ INICIAR MISIÓN
+                </button>
+            </footer>
+        </div>
+    </main>
+
+
+    
+
+    <!-- Manejador de sonido discreto en la esquina inferior derecha -->
+    <aside class="manejador-audio" id="manejador-audio" aria-label="Control de audio">
+        <button type="button" id="btn-toggle-audio" class="btn-audio-mini" title="Silenciar / Activar audio">
+            🔈
+        </button>
+        <input
+            type="range"
+            id="slider-volumen-audio"
+            class="slider-audio-mini"
+            min="0"
+            max="100"
+            value="85"
+            aria-label="Volumen general"
+        >
+        <span id="indicador-volumen-audio" class="valor-audio-mini">85%</span>
+    </aside>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
